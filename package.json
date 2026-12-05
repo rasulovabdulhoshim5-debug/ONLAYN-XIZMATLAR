@@ -1,0 +1,16 @@
+{
+  "name": "servio-telegram-orders",
+  "version": "1.5.0",
+  "private": true,
+  "type": "module",
+  "description": "SERVIO — 90 ta xizmatli platforma. Mijoz buyurtmalari bevosita Telegram botga yuboriladi; mobil pastki navigatsiya va buyurtma tasdiqlash oynasi.",
+  "scripts": {
+    "dev": "npx vercel dev",
+    "check": "node --check app.js && node --check services.js && node --check api/orders.js && node --check api/health.js && node --check scripts/smoke-test.mjs",
+    "test": "npm run check && node scripts/smoke-test.mjs",
+    "build": "npm test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
